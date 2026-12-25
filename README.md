@@ -1,10 +1,30 @@
 ## Hi, I'm Jigyasa Grover 👋
 
-14× AI & Open Source Award Winner · Google Developer Advisory Board (gDAB) · ML Google Developer Expert (GDE) · World Economic Forum Global Shaper · Co-author of [*Sculpting Data for ML*](https://jigyasa-grover.github.io/publications/) · LinkedIn Learning Instructor (45K+ learners)
+Machine Learning Engineer (Tech Lead) · Large-Scale Ranking, RecSys & Agentic AI Systems · Open-Source Contributor · Co-author of [*Sculpting Data for ML*](https://jigyasa-grover.github.io/publications/) · Google Developer Advisory Board (gDAB) · ML Google Developer Expert
 
-San Francisco Bay Area Machine Learning Tech Lead, AI Systems Architect, Educator, and Open-Source Contributor at [jigyasa-grover.github.io](https://jigyasa-grover.github.io/). Previously built billion-request ranking, ads prediction, feature stores, and multi-LLM agent platforms at Meta, Twitter (X), Faire, and Bordo AI, following an M.S. in CS (AI) at UC San Diego and selection to the Cornell, Maryland, Max Planck Pre-doctoral Research School (CMMRS, Top 30 globally).
+San Francisco Bay Area Machine Learning Engineer architecting large-scale deep ranking, real-time feature and serving infrastructure, distributed training, and production LLM/agent systems ([jigyasa-grover.github.io](https://jigyasa-grover.github.io/)). Previously built billion-request/day ads ranking, feature stores, calibrated bidding, real-time conversion signal monitoring, and multi-LLM agent platforms at Meta, Twitter (X), Faire, and Bordo AI, following an M.S. in CS (AI) at UC San Diego and selection to the Cornell, Maryland, Max Planck Pre-doctoral Research School (CMMRS, Top 30 globally).
 
-### Highlights & Ecosystem Impact
+### Core ML Engineering & Technical Stack
+
+| Domain | Production Systems, Architectures & Tooling |
+| :--- | :--- |
+| **Ranking, RecSys & Bidding** | Multi-task deep ranking (DCNv2, Mixture-of-Experts, sequence transformers, TwHIN graph embeddings), calibrated XGBoost bidding with Bayesian cold-start smoothing (+20% ROC-AUC, +40% PR-AUC), and billion-request/day serving under strict sub-50ms SLAs. |
+| **ML Infra & Accelerators** | Real-time feature stores and dynamic feature hydration, multi-GPU / Cloud TPU profiling (`torch_tpu`, `torch.compile`, `TorchDispatchMode`, XLA graph-break elimination), privacy-preserving serving (SKAdNetwork, 70% infra cost reduction), and real-time conversion signal anomaly detection. |
+| **LLM Systems, Agents & Evals** | Multi-LLM orchestration (Claude, Gemini, GPT) via LangGraph and Google ADK, embedding + RL dynamic tool selection, hybrid vector + Redis state stores, deterministic SQL ground-truth reward graders, trajectory eval harnesses, Pass^k reliability, and multimodal video evals. |
+| **Data-Centric & Privacy ML** | Differential Privacy ((ε, δ), DP-SGD, Rényi DP & PLD accounting), Confident Learning / label-noise detection (Cleanlab), automated data-cascade health gates, computer vision & IIIF pipelines (SDSC), and kinetic Monte Carlo / spatial agent simulation (NRC Canada, IRD Paris). |
+| **Core Stack** | Python, C++, SQL, Java · PyTorch, `torch_tpu`, Hugging Face (`transformers`, `peft`), TensorFlow, XGBoost, Spark · LangGraph, Google ADK, MCP, ChromaDB, Redis. |
+
+### Featured Systems, Benchmarks & Upstream Open Source
+
+- [TorchTPU Doctor (torch_tpu Profiler & Agent Skill)](https://jigyasa-grover.github.io/TorchTPUDoctor/) — 7-rule AST linter and `TorchDispatchMode` profiler cutting Cloud TPU v6e-1 LoRA latency 2,537× (47.3 s → 18.6 ms/step); merged upstream fix [huggingface/peft#4099](https://github.com/huggingface/peft/pull/4099), filed [google-pytorch/torch_tpu#6127](https://github.com/google-pytorch/torch_tpu/issues/6127) and [huggingface/transformers#50267](https://github.com/huggingface/transformers/pull/50267).
+- [Proof of Work: Agentic Video Evals with Gemini](https://jigyasa-grover.github.io/ProofOfWork/) — 5-pass multimodal screen-recording evaluator cutting token cost 98.1% (\$0.53 → \$0.011).
+- [Merge Conflict: Open Source in the Era of AI](https://jigyasa-grover.github.io/OpenSourceInTheEraOfAI/) — Quantitative analysis of AI PR throughput asymmetry, GSoC proposal cliffs, and maintainer trust gates.
+- [Differential Privacy in ML: (ε, δ), DP-SGD & Composition](https://jigyasa-grover.github.io/DifferentialPrivacy/) & [Privacy-Preserving Machine Learning](https://jigyasa-grover.github.io/PrivacyPreservingML1/) — Privacy accounting, attack surfaces, and runnable Python mechanisms.
+- [Data Cascades in Production ML](https://jigyasa-grover.github.io/Data-Cascades/) & [Label Noise Detection with Cleanlab](https://jigyasa-grover.github.io/DataCleaning-Cleanlab/) — Automated data-health gates and Confident Learning in Python.
+- [Technical Advisory Boards as a GTM Channel for AI & DevTools](https://jigyasa-grover.github.io/TechnicalAdvisoryBoardsDevToolsGTM/) — Builder TABs vs. Buyer CABs, pre-GA SDK triage, Pass^k reliability, and governance.
+- More code & deep dives: [Google ADK Agent Labs (LinkedIn Learning)](https://github.com/LinkedInLearning/hands-on-ai-building-agents-with-google-s-agent-development-toolkit-adk-2743271) · [Google ADK Agent Eval Labs](https://github.com/LinkedInLearning/evaluating-ai-agents-with-google-adk-11697044) · [Vertex AI PAIR LLM Comparator](https://jigyasa-grover.github.io/SmarterThanA5thGrader-LLMComparatorOnGoogleVertexAI/) · [Gemma RAG with ChromaDB](https://jigyasa-grover.github.io/BookBuddyInteractiveStorytellingUsingAGemmaBasedRAG/) · [Production CTR Estimation Series (Bing, Yahoo!, Alibaba DIEN)](https://jigyasa-grover.github.io/research-reading-approaches-to-click-through-rate-estimation-1-x/) · [All 12+ Systems & 245+ Upstream PRs](https://jigyasa-grover.github.io/projects/)
+
+### Recognition, Publications & Ecosystem Impact
 
 | Focus | Selected Milestones & Impact |
 | :--- | :--- |
@@ -12,18 +32,8 @@ San Francisco Bay Area Machine Learning Tech Lead, AI Systems Architect, Educato
 | **Global Educator (50K+)** | LinkedIn Learning Instructor (4 courses, 45,000+ enrolled, 22K+ bookmarks, 4.6–4.8★); partnered via Afterdays × Andrew Ng's AI Aspire to lead a 2-week in-person NYC Production GenAI Bootcamp at Morgan Stanley; enterprise curricula and workshops with FedEx (via Udacity), Accenture, Roblox, CommonSpirit Health, and Interview Kickstart. |
 | **Books & Research** | Co-author of [*Sculpting Data for ML*](https://jigyasa-grover.github.io/publications/) (assigned on Cornell Tech's CS 5781 syllabus; 100+ citations across NeurIPS, ICLR, EMNLP, NAACL, and ACM CHI); SSRN 2026 Enterprise LLM Readiness Framework (AI Assurance Council); 2× Springer chapters (cited by Stanford Cyber Policy Center); ACM IWST paper; technical reviewer and endorser for O'Reilly Media, Routledge, and Packt. |
 | **200+ Keynotes & Press** | Spoken across 21 countries at Google I/O, Google Cloud Next, The Linux Foundation (Open Source Summit NA/EU, AGNTCon + MCPCon), Codemotion Milan (Top 5 Speaker), Red Hat Summit, PyCon US, LeadDev, Harvard University, United Nations ITU, TEDAI SF, dbt Coalesce, and API Days; featured in Forbes, Business Insider, Communications of the ACM, MIT Sloan Management Review × BCG, VentureBeat, Observer, Grazia UK, NTD Live TV, and theCUBE. |
-| **14× Awards & OSS** | Red Hat Women in Open Source Academic Award, VentureBeat Women in AI Rising Star, Women in AI NA Young Role Model, Rise R&D Engineer of the Year, Built In Moxie, and DTU Distinguished Alumni; GitHub Arctic Code Vault Contributor, 2× GSoC & Org Admin (FOSSASIA, Pharo), Linux Foundation / ACM / Python program committees, and 245+ upstream PRs and issues across Hugging Face, PyTorch / TorchTPU, Apache, and Learn X in Y Minutes. |
+| **14× Awards & OSS** | Red Hat Women in Open Source Academic Award, VentureBeat Women in AI Rising Star, Women in AI NA Young Role Model, Rise R&D Engineer of the Year, Built In Moxie, and DTU Distinguished Alumni; GitHub Arctic Code Vault Contributor, 2× GSoC & Org Admin (FOSSASIA, Pharo), Linux Foundation / ACM / Python program committees, and 245+ upstream PRs and issues across Hugging Face, PyTorch / TorchTPU, Apache, FOSSASIA, Loklak, Hashkat, Loris, and Learn X in Y Minutes. |
 | **Advisory & Boards** | Technical and developer GTM advisor across 30+ organizations via [Afterdays](https://jigyasa-grover.github.io/advisory/) including Anthropic, Google, Meta, Apple, Microsoft, Amazon, Spotify, Adobe, Figma, Atlassian, Coinbase, Grammarly, Windsurf, Superhuman, Remitly, FedEx, and venture funds; AI Assurance Council and World Economic Forum Global Shapers member. |
-
-### Featured Engineering Deep Dives & Open-Source Systems
-
-- [TorchTPU Doctor (torch_tpu Profiler & Agent Skill)](https://jigyasa-grover.github.io/TorchTPUDoctor/) — 7-rule AST linter and `TorchDispatchMode` profiler cutting Cloud TPU v6e-1 LoRA latency 2,537× (47.3 s → 18.6 ms/step); merged upstream fix [huggingface/peft#4099](https://github.com/huggingface/peft/pull/4099).
-- [Merge Conflict: Open Source in the Era of AI](https://jigyasa-grover.github.io/OpenSourceInTheEraOfAI/) — Quantitative analysis of AI throughput asymmetry, GSoC proposal cliffs, and maintainer trust gates.
-- [Proof of Work: Agentic Video Evals with Gemini](https://jigyasa-grover.github.io/ProofOfWork/) — 5-pass multimodal screen-recording evaluator cutting token cost 98.1% (\$0.53 → \$0.011).
-- [Technical Advisory Boards as a GTM Channel for AI & DevTools](https://jigyasa-grover.github.io/TechnicalAdvisoryBoardsDevToolsGTM/) — Builder TABs vs. Buyer CABs, pre-GA SDK triage, Pass^k reliability, and governance.
-- [Differential Privacy in ML: (ε, δ), DP-SGD & Composition](https://jigyasa-grover.github.io/DifferentialPrivacy/) & [Privacy-Preserving Machine Learning](https://jigyasa-grover.github.io/PrivacyPreservingML1/) — Practical attacks, defenses, and runnable Python mechanisms.
-- [Data Cascades in Production ML](https://jigyasa-grover.github.io/Data-Cascades/) & [Label Noise Detection with Cleanlab](https://jigyasa-grover.github.io/DataCleaning-Cleanlab/) — Data-health gates and Confident Learning in Python.
-- More technical writing: [Vertex AI PAIR LLM Comparator](https://jigyasa-grover.github.io/SmarterThanA5thGrader-LLMComparatorOnGoogleVertexAI/) · [Gemma RAG with ChromaDB](https://jigyasa-grover.github.io/BookBuddyInteractiveStorytellingUsingAGemmaBasedRAG/) · [Production CTR Estimation Series (Bing, Yahoo!, Alibaba DIEN)](https://jigyasa-grover.github.io/research-reading-approaches-to-click-through-rate-estimation-1-x/) · [Python Programming Paradigms](https://jigyasa-grover.github.io/perceiving-python-programming-paradigms/)
 
 ### Connect & Explore
 
